@@ -1,6 +1,6 @@
 # AGENTS.md — totally-not-feign
 
-Kotlin library: declarative HTTP clients generated from Spring `@RequestMapping` interfaces shared between server and client. Published via JitPack (`com.github.NikichXP.totally-not-feign:<module>:<tag>`).
+Kotlin library: declarative HTTP clients generated from Spring `@RequestMapping` interfaces shared between server and client. Published via JitPack (`com.github.nikichxp.totally-not-feign:<module>:<tag>`).
 
 ## Build
 

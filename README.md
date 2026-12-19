@@ -36,11 +36,11 @@ repositories {
 
 dependencies {
     val tnf = "4.2.1-1"
-    implementation(platform("com.github.NikichXP.totally-not-feign:tnf-bom:$tnf"))
-    implementation("com.github.NikichXP.totally-not-feign:tnf-spring")
-    implementation("com.github.NikichXP.totally-not-feign:tnf-engine-ktor")
-    implementation("com.github.NikichXP.totally-not-feign:tnf-serializer-jackson")
-    implementation("com.github.NikichXP.totally-not-feign:tnf-resilience4j")
+    implementation(platform("com.github.nikichxp.totally-not-feign:tnf-bom:$tnf"))
+    implementation("com.github.nikichxp.totally-not-feign:tnf-spring")
+    implementation("com.github.nikichxp.totally-not-feign:tnf-engine-ktor")
+    implementation("com.github.nikichxp.totally-not-feign:tnf-serializer-jackson")
+    implementation("com.github.nikichxp.totally-not-feign:tnf-resilience4j")
     implementation("io.ktor:ktor-client-cio:<ktor-version>")
 }
 ```
